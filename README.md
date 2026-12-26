@@ -33,7 +33,7 @@ I build interactive web apps, full-stack systems, and developer tools — rangin
 | [**TaskFlow**](https://github.com/zayn88214/React-Project) | React 19, Vite, Tailwind v4 | Modern task management application built for smooth, focused productivity. |
 | [**Smart Study Flashcards**](https://github.com/zayn88214/Technical-Assessment-Persistent-mini-app) | Node.js, Express, SQLite, JS | Full-stack flashcard study app featuring animated 3D flip cards and persistent SQLite storage. |
 | [**Asad Hussain Portfolio**](https://github.com/zayn88214/asad-portfolio) | React, TypeScript, Three.js, GSAP | 3D-animated SEO specialist portfolio with React Three Fiber and Lenis smooth scrolling ([Live](https://asas-seo.vercel.app)). |
-| [**Node Notes**](https://github.com/zayn88214/basic-HTTP-server-project) | Node.js (`http` & `fs`) | Zero-dependency REST API and JSON-persisted notes app using only Node.js core modules. |
+| [**WanderWorld**](https://github.com/zayn88214/React-project-0-tour-travel-app) | React 18, Vite 5, CSS | Responsive tour and travel agency landing page showcasing destinations across Pakistan. |
 
 ### Spotlight: RoboPath Mini Compiler & 3D Robot IDE
 
